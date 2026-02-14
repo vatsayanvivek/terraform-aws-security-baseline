@@ -1,0 +1,10 @@
+aws_region             = "us-east-1"
+environment            = "production"
+project_name           = "security-baseline"
+vpc_cidr               = "10.0.0.0/16"
+availability_zones     = ["us-east-1a", "us-east-1b", "us-east-1c"]
+cloudtrail_bucket_name = "myorg-cloudtrail-logs"
+config_bucket_name     = "myorg-config-snapshots"
+enable_guardduty       = true
+enable_security_hub    = true
+alert_email            = "security-alerts@example.com"
